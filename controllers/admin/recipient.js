@@ -53,6 +53,8 @@ module.exports.uploadRecipientsCSV = async (req, res) => {
       update: {
         $set: {
           name: data["FULL NAME"],
+        },
+        $setOnInsert: {
           timestamp: new Date(),
         },
       },
