@@ -138,6 +138,17 @@
         <div class="valid-feedback">Looks good!</div>
         <div class="invalid-feedback">Enter an integer here...</div>
       </div>
+      <div class="form-check mb-3">
+        <label class="form-check-label" for="hide">Hide</label>
+        <input
+          <% if (danceClass.hide) { %> checked <% } %>
+          type="checkbox"
+          class="form-check-input"
+          role="switch"
+          id="hide"
+          name="danceClass[hide]"
+        />
+      </div>
       <button type="submit" class="btn btn-success">Submit</button>
     </form>
   </div>

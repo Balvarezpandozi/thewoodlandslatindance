@@ -20,6 +20,7 @@ module.exports.createClass = async (req, res) => {
     buttonPrompt,
     url,
     order,
+    hide,
   } = req.body.danceClass;
 
   if (!validateDanceClassDates(dates)) {
@@ -36,6 +37,7 @@ module.exports.createClass = async (req, res) => {
     buttonPrompt: buttonPrompt,
     url: url,
     order: order,
+    hide: Boolean(hide),
   });
 
   await newDanceClass.save();
@@ -62,7 +64,7 @@ module.exports.renderEditClassForm = async (req, res) => {
 
 module.exports.editClass = async (req, res) => {
   const updates = req.body.danceClass;
-
+  updates.hide = Boolean(updates.hide);
   if (!validateDanceClassDates(updates.dates)) {
     throw new Error("Invalid dates");
   } else {

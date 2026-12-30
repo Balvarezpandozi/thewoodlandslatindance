@@ -28,6 +28,7 @@ const DanceClassSchema = new Schema({
   postalCode: { type: String },
   url: { type: String, required: true },
   buttonPrompt: { type: String, required: true },
+  hide: { type: Boolean, required: true, default: false },
 });
 
 module.exports = mongoose.model("DanceClass", DanceClassSchema);

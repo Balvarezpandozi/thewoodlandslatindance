@@ -13,12 +13,12 @@ module.exports.renderBachataCrashCourse = (req, res) => {
   res.render("events/specialClass", {
     locals: viewLocals,
     danceClass: {
-      date: "October 18th",
+      date: "January 10th",
       time: "3:00 PM",
-      promoEnd: "October 17th",
-      promoPrice: "$20",
+      promoEnd: "January 9th",
+      promoPrice: "$10",
       regularPrice: "$25",
-      paymentLink: "https://member.life/thewoodlandslatindance/offer/5900",
+      paymentLink: "https://member.life/thewoodlandslatindance/offer/5218",
     },
   });
 };

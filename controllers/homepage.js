@@ -12,7 +12,7 @@ module.exports.renderHomepage = async (req, res) => {
       showFrom: { $lte: new Date(dateToUTCString(currDate)) },
       showUntil: { $gte: new Date(dateToUTCString(currDate)) },
     }),
-    DanceClasses.find().sort({ order: 1 }),
+    DanceClasses.find({ hide: false }).sort({ order: 1 }),
     Prices.find().sort({ order: 1 }),
   ]);
 
